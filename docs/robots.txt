@@ -1,0 +1,5 @@
+# Canonical: https://yyexee.github.io/pyrit/
+User-agent: *
+Allow: /
+
+Sitemap: https://yyexee.github.io/pyrit/sitemap.xml
